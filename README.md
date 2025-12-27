@@ -24,6 +24,7 @@
 * Steve Husak ([@shusak](https://github.com/shusak))
 * Tobie Langel ([@tobie](https://github.com/tobie))
 * Even Stensberg ([@evenstensberg](https://github.com/evenstensberg))
+* Sebastian Beltran ([@bjohansebas](https://github.com/bjohansebas))
 
 **Emeritus**
 
